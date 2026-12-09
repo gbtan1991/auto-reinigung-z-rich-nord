@@ -1,7 +1,7 @@
 import { mainServices, bookingUrl, calensoLinks, faqs } from '@/data/siteContent';
 import { serviceCategories } from '@/data/quoteData';
 export const logo = 'https://media.base44.com/images/public/6a27b1b13f389ee76e4848a5/564e5face_autoreinigung.png';
-export const offer = { name: 'Herbst-Aktion', bookingName: 'Herbstangebot', price: 'ab CHF 399.–', tax: 'inkl. MwSt. gemäss Buchungsportal', url: calensoLinks.aktionen.sommeraktion, items: ['Premium-Innenreinigung', 'Basic Aussenreinigung', 'Geruchsentfernung + Desinfektion', 'Felgenwäsche'] };
+export const offer = { name: 'Weihnachtsaktion', bookingName: 'Herbstangebot', price: 'ab CHF 399.–', tax: 'inkl. MwSt. gemäss Buchungsportal', url: calensoLinks.aktionen.sommeraktion, items: ['Premium-Innenreinigung', 'Basic Aussenreinigung', 'Geruchsentfernung + Desinfektion', 'Felgenwäsche'] };
 // Herbstangebot: live Calenso service 48832, geprüft am 01.10.2026.
 // Kein prozentualer Rabatt, Enddatum oder weitere Aktionsbedingungen veröffentlicht.
 export const categories = mainServices.map(s => ({ ...s, name: s.slug === 'politur' ? 'Politur / Lackpflege' : s.eyebrow, packages: s.packages.map(p => ({ ...p, bookingUrl: serviceCategories[s.slug].packages.find(x => x.name === p.name).bookingUrl })), addons: serviceCategories[s.slug].addons.map(a => ({ ...a, bookingUrl: a.serviceSlug === 'geruchsentfernung-desinfektion' ? `${bookingUrl}/info@autoreinigung-zuerich-nord.ch/geruchsentfernung-desinfektion` : a.serviceSlug === 'sitze-schamponieren' ? `${bookingUrl}/info@autoreinigung-zuerich-nord.ch/sitze-schamponieren` : a.bookingUrl })) }));
