@@ -127,6 +127,13 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="px-5 py-16 lg:px-8">
+        <div className="mx-auto max-w-7xl">
+          <SectionHeader eyebrow="Standort" title="Kontakt und Öffnungszeiten" text="Heerenwiesen 18, 8051 Zürich · Mo–Fr 08.00–12.00 und 13.30–18.00 Uhr, Sa 09.00–14.00 Uhr" />
+          <iframe title="Karte Autoreinigung Zürich-Nord" src="https://www.google.com/maps?q=Autoreinigung+Z%C3%BCrich+Nord,+Heerenwiesen+18,+8051+Z%C3%BCrich&output=embed" className="mt-8 h-[350px] w-full rounded-[2rem] border border-border" loading="lazy" />
+        </div>
+      </section>
+
       {/* Interne Verlinkung: Regionen */}
       <section className="bg-secondary/70 px-5 py-14 lg:px-8">
         <div className="mx-auto max-w-7xl">
