@@ -83,7 +83,7 @@ export default function Bewertungen() {
             <p className="text-sm text-muted-foreground">
               Oder direkt per WhatsApp:{" "}
               <a href={whatsappUrl} className="inline-flex items-center gap-1 font-semibold text-primary underline">
-                <MessageCircle className="h-4 w-4" /> +41 79 741 56 58
+                <MessageCircle className="h-4 w-4" /> +41 76 395 80 50
               </a>
             </p>
           </div>
