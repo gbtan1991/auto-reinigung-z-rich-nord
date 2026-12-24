@@ -37,7 +37,7 @@ function buildSchema(type, extra = {}) {
       },
       areaServed: {
         "@type": "GeoCircle",
-        geoMidpoint: { "@type": "GeoCoordinates", latitude: 47.4114, longitude: 8.5481 },
+        geoMidpoint: { "@type": "GeoCoordinates", latitude: 47.4054661, longitude: 8.5739538 },
         geoRadius: "20000",
       },
     });
