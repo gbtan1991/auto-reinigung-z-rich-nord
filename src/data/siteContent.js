@@ -36,6 +36,8 @@ export const calensoLinks = {
 export const googleReviewUrl = "https://g.page/autoreinigungzuerichnord";
 export const whatsappUrl = "https://wa.me/41763958050?text=Guten%20Tag%2C%20ich%20interessiere%20mich%20f%C3%BCr%20eine%20professionelle%20Autoreinigung%20in%20Z%C3%BCrich%20Nord.";
 export const phoneUrl = "tel:+41445119490";
+export const instagramUrl = "https://www.instagram.com/autoreinigungzuerichnord/";
+export const reviewWriteUrl = "https://search.google.com/local/writereview?placeid=ChIJ_7hxivmloUcRwinm5kNPf8E";
 
 export const images = {
   heroRim: "https://media.base44.com/images/public/6a27b1b13f389ee76e4848a5/5e32c2312_zuerich-nord-autoreinigung-felgenreinigung.jpg",
@@ -318,7 +320,7 @@ export const googleBusinessProfile = {
   name: "Autoreinigung Zürich-Nord",
   placeId: "ChIJ_7hxivmloUcRwinm5kNPf8E",
   rating: 4.6,
-  reviewCount: 47,
+  reviewCount: 60,
 };
 
 export const faqs = [
@@ -357,19 +359,20 @@ export const localBusinessSchema = {
   },
   geo: {
     "@type": "GeoCoordinates",
-    latitude: 47.4114,
-    longitude: 8.5481,
+    latitude: 47.4054661,
+    longitude: 8.5739538,
   },
   telephone: "+41445119490",
   email: "info@autoreinigung-zuerich-nord.ch",
   url: "https://www.autoreinigung-zuerich-nord.ch/",
   sameAs: [
     "https://g.page/autoreinigungzuerichnord",
+    "https://www.instagram.com/autoreinigungzuerichnord/",
   ],
   aggregateRating: {
     "@type": "AggregateRating",
     ratingValue: "4.6",
-    reviewCount: "47",
+    reviewCount: "60",
     bestRating: "5",
     worstRating: "1",
   },
