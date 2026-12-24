@@ -14,6 +14,9 @@ if (legacyHash.startsWith('#/')) {
   window.history.replaceState(window.history.state, '', target);
 }
 
+// Der statische Firmen-Datensatz aus index.html ist für Crawler ohne JavaScript; ab hier setzt die SEO-Komponente pro Seite den richtigen.
+document.getElementById('mf-ld')?.remove();
+
 ReactDOM.createRoot(document.getElementById('root')).render(
   <App />
 )
