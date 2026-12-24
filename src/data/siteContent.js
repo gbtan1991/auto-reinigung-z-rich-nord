@@ -330,7 +330,7 @@ export const faqs = [
   { q: "Kann ich online einen Termin buchen?", a: "Ja. Über unsere Online-Buchung sichern Sie sich sekundenschnell Ihren Wunschtermin – für Innenreinigung, Aussenreinigung, Politur, Leasingrückgabe oder MFK-Vorbereitung. Die Buchung dauert weniger als 60 Sekunden." },
   { q: "Wo befindet sich Autoreinigung Zürich-Nord und wie komme ich hin?", a: "Unser Betrieb befindet sich an der Heerenwiesen 18, 8051 Zürich-Schwamendingen. Erreichbar mit dem Auto über die Schaffhauserstrasse oder die Zürichbergstrasse. Mit dem ÖV: Tram 10 oder 14 bis Schaffhauserplatz, dann Bus 63. Gut erreichbar aus Oerlikon, Schwamendingen, Seebach, Opfikon, Glattbrugg, Wallisellen und der ganzen Region Zürich Nord." },
   { q: "Ist eine Leasingrückgabe-Reinigung bei Ihnen möglich?", a: "Ja – die Leasingrückgabe ist eine unserer Spezialitäten. Wir bereiten Ihr Fahrzeug innen und aussen auf, um teure Nachforderungen zu vermeiden. Auf Wunsch entfernen wir zusätzlich leichte Kratzer und Gerüche." },
-  { q: "Wie kann ich eine Autoaufbereitung in Zürich Nord anfragen?", a: "Am einfachsten über unsere Online-Buchung. Sie können uns auch anrufen: +41 44 511 94 90 oder per WhatsApp: +41 79 378 44 23. Für Firmenflotten und spezielle Aufbereitungen erstellen wir Ihnen gerne ein individuelles Angebot." }
+  { q: "Wie kann ich eine Autoaufbereitung in Zürich Nord anfragen?", a: "Am einfachsten über unsere Online-Buchung. Sie können uns auch anrufen: +41 44 511 94 90 oder per WhatsApp: +41 76 395 80 50. Für Firmenflotten und spezielle Aufbereitungen erstellen wir Ihnen gerne ein individuelles Angebot." }
 ];
 
 export const contact = {
