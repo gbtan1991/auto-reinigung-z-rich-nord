@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Clock, Cookie, Mail, MapPin, Phone, Star } from "lucide-react";
-import { bookingUrl, contact, googleReviewUrl, images, mainServices } from "@/data/siteContent";
+import { bookingUrl, contact, googleReviewUrl, images, instagramUrl, mainServices, phoneUrl, reviewWriteUrl } from "@/data/siteContent";
 import { standorte } from "@/data/seoData";
 import NewsletterSignup from "./NewsletterSignup";
 
@@ -23,6 +23,10 @@ export default function Footer() {
             <a href={googleReviewUrl} target="_blank" rel="noreferrer" className="mt-5 inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-bold text-primary-foreground transition hover:-translate-y-0.5 hover:shadow-lg">
               <Star className="h-4 w-4 fill-primary-foreground" /> 4.6 ★ auf Google
             </a>
+            <div className="mt-4 flex flex-col gap-2 text-sm font-semibold text-primary">
+              <a href={reviewWriteUrl} target="_blank" rel="noreferrer" className="hover:underline">Bewertung auf Google schreiben</a>
+              <a href={instagramUrl} target="_blank" rel="noreferrer" className="hover:underline">Instagram</a>
+            </div>
           </div>
           <div>
             <h3 className="mb-4 font-heading text-base font-bold">Dienstleistungen</h3>
@@ -48,8 +52,8 @@ export default function Footer() {
             <h3 className="mb-4 font-heading text-base font-bold">Kontakt</h3>
             <div className="flex flex-col gap-3 text-sm text-muted-foreground">
               <p className="flex items-start gap-3"><MapPin className="mt-0.5 h-4 w-4 shrink-0 text-primary" /> {contact.address}</p>
-              <p className="flex items-start gap-3"><Mail className="mt-0.5 h-4 w-4 shrink-0 text-primary" /> {contact.email}</p>
-              <p className="flex items-start gap-3"><Phone className="mt-0.5 h-4 w-4 shrink-0 text-primary" /> <span>{contact.phone}<br />{contact.mobile}</span></p>
+              <p className="flex items-start gap-3"><Mail className="mt-0.5 h-4 w-4 shrink-0 text-primary" /> <a href={`mailto:${contact.email}`} className="hover:text-primary">{contact.email}</a></p>
+              <p className="flex items-start gap-3"><Phone className="mt-0.5 h-4 w-4 shrink-0 text-primary" /> <span><a href={phoneUrl} className="hover:text-primary">{contact.phone}</a><br /><a href={`tel:${contact.mobile.replace(/\s/g, "")}`} className="hover:text-primary">{contact.mobile}</a></span></p>
               <p className="flex items-start gap-3"><Clock className="mt-0.5 h-4 w-4 shrink-0 text-primary" /> {contact.hours}</p>
             </div>
           </div>
